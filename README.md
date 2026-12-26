@@ -2,7 +2,7 @@
 
 > Auto-generated index of [@oleg-koval](https://github.com/oleg-koval) template repositories.
 
-> Last updated: 2026-12-25 06:00 UTC · [12 templates found](https://github.com/oleg-koval?tab=repositories&q=&type=template)
+> Last updated: 2026-12-26 06:00 UTC · [12 templates found](https://github.com/oleg-koval?tab=repositories&q=&type=template)
 
 
 ## Templates
@@ -17,6 +17,7 @@
 
 | Repo | Description | Topics | Stars | CI |
 |------|-------------|--------|-------|-----|
+| [workflows](https://github.com/oleg-koval/workflows) | Reusable GitHub Actions workflows collection | `github-actions-workflow` `github-workflow` `starter-template` `managed` | ⭐ 1 | [![ci](https://github.com/oleg-koval/workflows/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/workflows/actions) |
 | [herdr-mod-starter](https://github.com/oleg-koval/herdr-mod-starter) | Generic native Herdr mod template with pure domain logic, Charter checks and quality hooks. | `herdr` `javascript` `managed` `starter-template` | ⭐ 0 | [![ci](https://github.com/oleg-koval/herdr-mod-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/herdr-mod-starter/actions) |
 | [herdr-layout-starter](https://github.com/oleg-koval/herdr-layout-starter) | Generic native Herdr layout template with Charter checks, quality hooks and safe installation. | `herdr` `javascript` `managed` `starter-template` | ⭐ 0 | [![ci](https://github.com/oleg-koval/herdr-layout-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/herdr-layout-starter/actions) |
 | [chrome-extension-starter](https://github.com/oleg-koval/chrome-extension-starter) | Chrome Extension Starter: Manifest V3 + TypeScript + Charter quality gates. | `agents-md` `browser-extension` `chrome-extension` `starter-template` `typescript` `managed` | ⭐ 1 | [![ci](https://github.com/oleg-koval/chrome-extension-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/chrome-extension-starter/actions) |
@@ -46,12 +47,6 @@
 | Repo | Description | Topics | Stars | CI |
 |------|-------------|--------|-------|-----|
 | [py-starter](https://github.com/oleg-koval/py-starter) | Python starter: uv + ruff + ty + pytest. AGENTS.md included. | `agents-md` `python` `ruff` `starter-template` `uv` `managed` | ⭐ 1 | [![ci](https://github.com/oleg-koval/py-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/py-starter/actions) |
-
-### 📦 Other
-
-| Repo | Description | Topics | Stars | CI |
-|------|-------------|--------|-------|-----|
-| [workflows](https://github.com/oleg-koval/workflows) | Reusable GitHub Actions workflows collection | `github-actions-workflow` `github-workflow` `starter-template` `managed` | ⭐ 1 | [![ci](https://github.com/oleg-koval/workflows/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/workflows/actions) |
 
 ### 📦 Monkey C
 
