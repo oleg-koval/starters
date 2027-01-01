@@ -157,3 +157,47 @@ For a solo founder: this means resisting the temptation to adopt enterprise patt
 - PRs that bypass pre-commit hooks (`--no-verify`) are rejected without review.
 - Disagreement with a rule → open an issue against [`oleg-koval/starters`](https://github.com/oleg-koval/starters), not a silent violation in a starter.
 - AI agents must refuse to generate code that violates §2. If asked to, explain which rule is violated and propose a compliant alternative.
+
+---
+
+## §7 Starter-first (hard rule)
+
+Every new repository under `oleg-koval` starts from a `*-starter` template. No exceptions for prototypes, private repos or small tools. A local `git init` meant for that account counts as a new repository.
+
+### §7.1 Pick a starter
+
+List the current starters. Trust the live list over any copy of it:
+
+```bash
+gh repo list oleg-koval --limit 400 --json name,description,isTemplate \
+  --jq '.[] | select(.isTemplate and (.name | endswith("-starter"))) | "\(.name): \(.description)"'
+```
+
+Choose by purpose first (agent skill, browser extension, watch face, mobile app), then by language. A starter fits when the project keeps its toolchain and layout. If you would replace either one, it does not fit.
+
+```bash
+gh repo create oleg-koval/NAME --private --template oleg-koval/FIT-starter --clone
+```
+
+### §7.2 No starter fits: create it first
+
+Create `<kind>-starter` from the closest existing starter, so it inherits the house style. Finish it, then create the project from it.
+
+```bash
+gh repo create oleg-koval/KIND-starter --public --template oleg-koval/CLOSEST-starter --clone
+```
+
+A starter is finished when all of these hold:
+
+- [ ] Generic: a small working example, no product code, no names left over from the source starter
+- [ ] `AGENTS.md` with setup, commands, conventions and "don't" sections that match the real scripts
+- [ ] Lint, format, tests and the §2.2 file cap run in pre-commit hooks (§2.4) and in CI
+- [ ] CI is green on `main`, with actions pinned to commit SHAs
+- [ ] README, LICENSE, SECURITY.md, CODEOWNERS and a PR template
+- [ ] Publishing jobs are skipped in the template itself: `if: ${{ !github.event.repository.is_template }}`
+- [ ] Marked as a template and tagged: `gh repo edit oleg-koval/KIND-starter --template --add-topic starter-template`
+- [ ] Enrolled in Fleet with its `add-to-fleet` skill
+
+### §7.3 Enforcement
+
+A hook in `shared-agent-knowledge` blocks other ways of creating a repository. [`audit.sh`](./audit.sh) runs daily here and fails when a repository slipped through. CI sees public repositories only. Run `./audit.sh` with the owner's `gh` login to cover private ones.

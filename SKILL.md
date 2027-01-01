@@ -1,6 +1,6 @@
 ---
 name: starter-rules
-description: Load and enforce the hard rules every oleg-koval/* starter must obey. Use when starting or auditing work in saas-init, ts-npm-starter, go-starter, py-starter, or any future oleg-koval template repo. Covers functional style, 300-line file cap, E2E > unit tests, pre-commit hooks, no-comment policy, KISS/DRY/SOLID, and Vertical Slice as default architecture for SaaS/app starters.
+description: Load and enforce the hard rules every oleg-koval/* starter must obey. Use BEFORE creating any new oleg-koval repository, to pick or create its starter, and when starting or auditing work in saas-init, ts-npm-starter, go-starter, py-starter, or any future oleg-koval template repo. Covers functional style, 300-line file cap, E2E > unit tests, pre-commit hooks, no-comment policy, KISS/DRY/SOLID, and Vertical Slice as default architecture for SaaS/app starters.
 license: MIT
 compatibility: Codex, Claude Code, Cursor, and other Agent Skills compatible tools.
 metadata:
@@ -22,6 +22,7 @@ Load the canonical hard rules for every `oleg-koval/*` starter repo and verify t
 
 ## When to Use
 
+- Creating any new `oleg-koval` repository: follow `RULES.md §7` before anything else
 - Starting a new coding session in any `oleg-koval/*` template repo
 - Auditing an existing starter for rule compliance before a release or PR merge
 - Onboarding a new contributor (human or AI) to a starter
@@ -60,6 +61,8 @@ Full rule details: [`RULES.md`](./RULES.md)
 Architecture options and future starters: `RULES.md §3`
 
 Unix principles: `RULES.md §4`
+
+New repositories and new starters: `RULES.md §7`
 
 ## Verification
 
