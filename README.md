@@ -2,7 +2,7 @@
 
 > Auto-generated index of [@oleg-koval](https://github.com/oleg-koval) template repositories.
 
-> Last updated: 2027-01-01 06:00 UTC · [12 templates found](https://github.com/oleg-koval?tab=repositories&q=&type=template)
+> Last updated: 2027-01-01 16:38 UTC · [13 templates found](https://github.com/oleg-koval?tab=repositories&q=&type=template)
 
 
 ## Templates
@@ -33,8 +33,8 @@
 
 | Repo | Description | Topics | Stars | CI |
 |------|-------------|--------|-------|-----|
+| [kitty-starter](https://github.com/oleg-koval/kitty-starter) | A minimal, generalized template for kitty terminal customizations (kittens, remote-control tools, documented kitty.conf snippets). | `managed` `starter-template` | ⭐ 1 | [![ci](https://github.com/oleg-koval/kitty-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/kitty-starter/actions) |
 | [skill-starter](https://github.com/oleg-koval/skill-starter) | Template for a repo that ships one agent skill (Claude Code and Codex), with a first-run credential prompt | `agent-skills` `claude-code` `starter-template` | ⭐ 1 | [![ci](https://github.com/oleg-koval/skill-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/skill-starter/actions) |
-| [kitty-starter](https://github.com/oleg-koval/kitty-starter) | A minimal, generalized template for kitty terminal customizations (kittens, remote-control tools, documented kitty.conf snippets). | `managed` | ⭐ 1 | [![ci](https://github.com/oleg-koval/kitty-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/kitty-starter/actions) |
 
 ### 🦀 Rust
 
@@ -47,6 +47,12 @@
 | Repo | Description | Topics | Stars | CI |
 |------|-------------|--------|-------|-----|
 | [py-starter](https://github.com/oleg-koval/py-starter) | Python starter: uv + ruff + ty + pytest. AGENTS.md included. | `agents-md` `python` `ruff` `starter-template` `uv` `managed` | ⭐ 1 | [![ci](https://github.com/oleg-koval/py-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/py-starter/actions) |
+
+### 📦 Dockerfile
+
+| Repo | Description | Topics | Stars | CI |
+|------|-------------|--------|-------|-----|
+| [docker-local-starter](https://github.com/oleg-koval/docker-local-starter) | Starter for local dev with nodejs and docker | `managed` `starter-template` | ⭐ 1 | [![ci](https://github.com/oleg-koval/docker-local-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-koval/docker-local-starter/actions) |
 
 ### 📦 Monkey C
 
